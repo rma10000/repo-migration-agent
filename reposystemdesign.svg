@@ -1,0 +1,73 @@
+<svg class="light" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1582.46 146.9" width="1582.46" height="146.9" id="m08a678__root" data-diagram-type="flowchart">
+  <style data-mercat-style="universal">.mercat text{font-family:'Google Sans',Roboto,Arial,sans-serif;fill:var(--m-text);dominant-baseline:central}.mercat .m-node .m-shape{fill:var(--m-node-fill);stroke:var(--m-node-stroke);stroke-width:1.5px}.mercat .m-edge .m-path{fill:none;stroke:var(--m-line);stroke-width:1.5px}.mercat .m-edge-label .m-pill-bg,.mercat .m-edge-label .m-shape{fill:var(--m-pill-bg);stroke:var(--m-pill-border);stroke-width:1px}.mercat .m-edge-label .m-label{fill:var(--m-text-sec)}.mercat .t-label{font-size:13px;font-weight:500}.mercat .t-edge{font-size:11px;font-weight:400}</style>
+  <style data-mercat-style="theme-light">#m08a678__root{--m-text:#1f1f1f;--m-text-sec:#797979;--m-line:#545454;--m-node-fill:#f8f9fa;--m-node-stroke:#747775;--m-pill-bg:#fbfbfb;--m-pill-border:#d7d7d7}</style>
+  <style data-mercat-style="theme-dark">#m08a678__root.dark{--m-text:#e3e3e3;--m-text-sec:#959595;--m-line:#bfbfbf;--m-node-fill:#2d2e30;--m-node-stroke:#8e918f;--m-pill-bg:#232323;--m-pill-border:#424242}</style>
+  <g class="mercat mercat-flowchart" transform="translate(-35, -76.55)">
+    <defs>
+      <marker id="m08a678__mk-arrow" refX="9.45" refY="3.4" markerWidth="10.8" markerHeight="6.8" markerUnits="userSpaceOnUse" orient="auto-start-reverse">
+        <path d="M 0 0 L 10.8 3.4 L 0 6.8 Z" class="m-marker" fill="var(--m-line)" stroke="none"/>
+      </marker>
+    </defs>
+    <g class="m-node m-edge" id="m08a678__edge__A__B__0" data-role="connector">
+      <path d="M 245.44 150 L 304.09 150" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__B__C__0" data-role="connector">
+      <path d="M 479.19 150 L 537.84 150" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__C__D__0" data-role="connector">
+      <path d="M 738.85 150 L 857.51 150" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__D__C__0" data-role="connector">
+      <path d="M 927.36 176.9 L 927.36 190.9 Q 927.36 196.9, 921.36 196.9 L 645.02 196.9 Q 639.02 196.9, 639.02 190.9 L 639.02 178.25" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__D__E__0" data-role="connector">
+      <path d="M 995.86 143.72 L 1025.86 143.72 Q 1031.86 143.72, 1031.86 137.72 L 1031.86 116 Q 1031.86 110, 1037.86 110 L 1166.31 110" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__D__F__0" data-role="connector">
+      <path d="M 995.86 156.28 L 1025.86 156.28 Q 1031.86 156.28, 1031.86 162.28 L 1031.86 184 Q 1031.86 190, 1037.86 190 L 1114.51 190" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-edge" id="m08a678__edge__F__G__0" data-role="connector">
+      <path d="M 1326.65 190 L 1385.3 190" class="m-path" marker-end="url(#m08a678__mk-arrow)"/>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__A" data-role="vertex">
+      <rect x="50" y="131.55" width="195.44" height="36.9" class="m-shape"/>
+      <text x="147.72" y="150" class="m-label t-label" text-anchor="middle">Legacy Service &amp; Runbook</text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__B" data-role="vertex">
+      <rect x="305.44" y="123.1" width="173.75" height="53.8" class="m-shape"/>
+      <text x="392.32" y="150" class="m-label t-label" text-anchor="middle"><tspan x="392.32" dy="-8.45px">AST &amp; Runbook Search</tspan><tspan x="392.32" dy="16.9px">tree-sitter + SQLite</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__C" data-role="vertex">
+      <rect x="539.19" y="123.1" width="199.66" height="53.8" class="m-shape"/>
+      <text x="639.02" y="150" class="m-label t-label" text-anchor="middle"><tspan x="639.02" dy="-8.45px">Migration Runner</tspan><tspan x="639.02" dy="16.9px">Groq Cache / Offline Demo</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__D" data-role="vertex">
+      <rect x="858.85" y="123.1" width="137" height="53.8" class="m-shape"/>
+      <text x="927.36" y="150" class="m-label t-label" text-anchor="middle"><tspan x="927.36" dy="-8.45px">Isolated Sandbox</tspan><tspan x="927.36" dy="16.9px">Patch &amp; pytest</tspan></text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__E" data-role="vertex">
+      <rect x="1167.66" y="91.55" width="107.19" height="36.9" class="m-shape"/>
+      <text x="1221.25" y="110" class="m-label t-label" text-anchor="middle">Auto-Revert</text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__F" data-role="vertex">
+      <rect x="1115.86" y="171.55" width="210.79" height="36.9" class="m-shape"/>
+      <text x="1221.25" y="190" class="m-label t-label" text-anchor="middle">SHA-256 Check &amp; .txt Report</text>
+    </g>
+    <g class="m-node m-node--rect" id="m08a678__node__G" data-role="vertex">
+      <rect x="1386.65" y="171.55" width="215.81" height="36.9" class="m-shape"/>
+      <text x="1494.55" y="190" class="m-label t-label" text-anchor="middle">TypeScript PR Review Screen</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="740.31" y="185.75" width="85.77" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="783.19" y="196.9" class="m-label t-edge" text-anchor="middle">Tests Fail &lt; 3x</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1061.62" y="98.85" width="76.28" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1099.76" y="110" class="m-label t-edge" text-anchor="middle">Tests Fail 3x</text>
+    </g>
+    <g class="m-edge-label">
+      <rect x="1039.77" y="178.85" width="68.17" height="22.3" rx="11.15" ry="11.15" class="m-pill-bg"/>
+      <text x="1073.86" y="190" class="m-label t-edge" text-anchor="middle">Tests Pass</text>
+    </g>
+  </g>
+</svg>
