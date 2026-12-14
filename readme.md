@@ -51,10 +51,9 @@ python -m backend.evals; python run_demo.py
 Dependencies only need to be installed once. On future runs, activate your virtual environment and run run_demo.py:
 ```.\.venv\Scripts\Activate.ps1; python run_demo.py ```   
 
-# Mac/Linux: 
-``` source .venv/bin/activate && python run_demo.py
+Mac/Linux: 
+``` source .venv/bin/activate && python run_demo.py ```
 
-```
 Once running, open http://localhost:5173 to inspect the code diff, review the .txt verification report, and click Approve & Commit PR or Reject & Revert. (Add a free GROQ_API_KEY in .env if you want to run live inference instead of the offline demo)
 
 # Results 
