@@ -15,7 +15,7 @@ jobs:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN}}
         run: |
           HOST="github.com"
-          git clone --depth=1 "https://x-access-token:${GH_TOKEN}@${HOST}/${GITHUB_REPOSITORY}.git"
+          git clone --depth=1 "https://x-access-token:${GH_TOKEN}@${HOST}/${GITHUB_REPOSITORY}.git" app
       - uses: actions/setup-python@v5
         with:
             python-version: "3.11"
