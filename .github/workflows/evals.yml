@@ -9,9 +9,10 @@ jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
-        with:
-         fetch-depth: 0
+      - name: Checkout SHA-256 repository
+        run: |
+          git clone --depth=1 https://github.com.
+          git checkout main
       - uses: actions/setup-python@v5
         with:
             python-version: "3.11"
