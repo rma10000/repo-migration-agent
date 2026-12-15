@@ -4,19 +4,24 @@ on:
   push:
     branches: [main]
   pull_request:
+  workflow_dispatch: 
 
 jobs:
   checks:
     runs-on: ubuntu-latest
     steps:
       - name: Checkout SHA-256 repository
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN}}
         run: |
-          git clone --depth=1 https://github.com.
-          git checkout main
+          HOST="github.com"
+          git clone --depth=1 "https://x-access-token:${GH_TOKEN}@${HOST}/${GITHUB_REPOSITORY}.git"
       - uses: actions/setup-python@v5
         with:
             python-version: "3.11"
       - name: Install dependencies
-        run: pip install -r requirements.txt
+        run: |
+          python -m pip install --upgrade pip 
+          pip install -r requirements.txt
       - name: Run Search & Path-Safety Checks
         run: python -m backend.evals
