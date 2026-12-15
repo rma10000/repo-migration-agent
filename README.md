@@ -8,13 +8,13 @@ A local tool that upgrades outdated Python dependencies, checks fixes against py
 
 Migrating a live service from Pydantic v1 to v2 is tedious, and blind find-and-replace edits break production code fast. Most coding assistants make this worse by suggesting outdated syntax instead of checking the actual release notes.
 This tool turns dependency upgrades into a reliable, step-by-step workflow:
-• Reads real release notes first: Parses Python functions with tree-sitter and indexes local Markdown runbooks in SQLite (sqlite-vec and FTS5) so edits follow documented upgrade rules
-• Tests every change safely: Applies patches strictly inside .sandbox/ and runs pytest. If tests fail, it reads the traceback and retries up to 3 times, reverting the workspace automatically if it cannot get a green build
-• Audit and compliance ready: In FCA-regulated FinTech and enterprise teams (aligned with DORA and SOC 2 change-management controls), automated code changes cannot ship unchecked. Every run checks SHA-256 file hashes, writes a plain-text audit report (reports/*.txt), and pauses for explicit engineer approval in a TypeScript PR review screen
+* Reads real release notes first: Parses Python functions with tree-sitter and indexes local Markdown runbooks in SQLite (sqlite-vec and FTS5) so edits follow documented upgrade rules
+* Tests every change safely: Applies patches strictly inside .sandbox/ and runs pytest. If tests fail, it reads the traceback and retries up to 3 times, reverting the workspace automatically if it cannot get a green build
+* Audit and compliance ready: In FCA-regulated FinTech and enterprise teams (aligned with DORA and SOC 2 change-management controls), automated code changes cannot ship unchecked. Every run checks SHA-256 file hashes, writes a plain-text audit report (reports/*.txt), and pauses for explicit engineer approval in a TypeScript PR review screen
 
 ## Before and After (What it solves)
-• Before: examples/legacy_service/models.py uses deprecated Pydantic v1 @validator decorators and .dict(by_alias=True), causing deprecation failures and schema drift under Pydantic v2.
-• After: Attempt 1 introduces a deliberate invalid_flag=True argument that fails pytest with a TypeError. Attempt 2 reads the traceback, applies the documented model_dump(by_alias=True, mode='json') fix, passes pytest, and produces a clean PR diff ready for sign-off.
+* Before: examples/legacy_service/models.py uses deprecated Pydantic v1 @validator decorators and .dict(by_alias=True), causing deprecation failures and schema drift under Pydantic v2.
+* After: Attempt 1 introduces a deliberate invalid_flag=True argument that fails pytest with a TypeError. Attempt 2 reads the traceback, applies the documented model_dump(by_alias=True, mode='json') fix, passes pytest, and produces a clean PR diff ready for sign-off.
 
 ## System Design
 ![System Design](docs/reposytemdesign.svg)
