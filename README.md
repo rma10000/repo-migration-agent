@@ -1,5 +1,7 @@
 # Repo-Migration-Agent
 
+[![CI Checks](https://github.com/rma10000/repo-migration-agent/actions/workflows/evals.yml/badge.svg)](https://github.com/rma10000/repo-migration-agent/actions/workflows/evals.yml)
+
 A local tool that upgrades outdated Python dependencies, checks fixes against pytest, and writes a plain-text report before you approve the Pull Request
 
 ## Why I Built This
